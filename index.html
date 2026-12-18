@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>クリーニングヴィクトリー｜秋田市楢山佐竹町</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#2b2b2b;--mute:#6d6d6d;--line:#d9d9d6;--paper:#fbfbf9;--accent:#3c5a6e;
+    --serif:"Noto Serif JP","Hiragino Mincho ProN","Yu Mincho",serif;
+    --sans:"Noto Sans JP","Hiragino Kaku Gothic ProN",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body,p,li,td,th,h1,h2{word-break:keep-all;line-break:strict;overflow-wrap:break-word}
+  p,li,td{text-wrap:pretty}
+  h1,h2{text-wrap:balance}
+  body{font-family:var(--sans);color:var(--ink);background:var(--paper);line-height:2;letter-spacing:.08em;font-weight:300;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit;text-decoration:none}
+
+  /* FV */
+  .fv{position:relative;min-height:100vh;background:url('images/fv.jpg') center/cover no-repeat;overflow:hidden}
+  .fv::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(0,0,0,.6) 0%,rgba(0,0,0,.25) 45%,rgba(0,0,0,0) 75%)}
+  .fv-inner{position:relative;z-index:1;min-height:100vh;display:grid;grid-template-columns:1fr 1.1fr}
+  .brand-vertical{position:absolute;top:56px;left:36px;writing-mode:vertical-rl;font-size:12px;color:rgba(255,255,255,.85);letter-spacing:.35em}
+  .catch{grid-column:1;display:flex;align-items:center;padding:120px 0 80px 22%}
+  .catch h1{writing-mode:vertical-rl;font-family:var(--serif);font-weight:400;font-size:clamp(26px,3.3vw,46px);line-height:2.1;letter-spacing:.22em;white-space:nowrap;color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.45)}
+  .fv-side{position:absolute;left:30%;bottom:14vh;width:34%;max-width:420px;z-index:2;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+  .fv-intro{font-size:15px;line-height:2.2;letter-spacing:.14em;margin-bottom:36px;color:#fff;text-shadow:0 1px 12px rgba(0,0,0,.5)}
+  .fv .btn{border-color:#fff;color:#fff;background:transparent}
+  .fv .btn:hover{background:#fff;color:var(--ink)}
+  .btn{display:inline-block;padding:18px 52px;border:1px solid var(--accent);background:rgba(255,255,255,.55);color:var(--accent);font-family:var(--serif);font-size:15px;letter-spacing:.2em;transition:background-color .45s ease,color .45s ease,letter-spacing .45s ease,box-shadow .45s ease}
+  .btn:hover{background:var(--accent);color:#fff;letter-spacing:.3em;box-shadow:0 10px 24px rgba(60,90,110,.18)}
+
+  /* Sections */
+  .sec{padding:140px 8%}
+  .bg-soft{background:#f2f3f1}
+  .sec-head{font-family:var(--serif);font-size:13px;letter-spacing:.4em;color:var(--mute);margin-bottom:14px}
+  .sec-title{font-family:var(--serif);font-weight:400;font-size:clamp(24px,2.8vw,34px);line-height:1.8;letter-spacing:.16em;margin-bottom:36px}
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:9%;align-items:center;max-width:1180px;margin:0 auto}
+  .split.rev .split-img{order:2}
+  .split-img{overflow:hidden}
+  .split-img img{width:100%;aspect-ratio:4/5;object-fit:cover;transition:transform 1.2s ease}
+  .split-img:hover img{transform:scale(1.03)}
+  .split-text p{font-size:15px;line-height:2.2;color:#444;margin-bottom:1.4em}
+  .points{list-style:none;margin-top:28px;border-top:1px solid var(--line)}
+  .points li{padding:18px 0;border-bottom:1px solid var(--line);font-size:14px;color:#444;line-height:2}
+  .points strong{font-family:var(--serif);font-weight:400;color:var(--ink);display:block;font-size:16px;letter-spacing:.14em}
+
+  .reviews{max-width:860px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+  .review{border-left:1px solid var(--line);padding:6px 0 6px 20px}
+  .stars{color:#b9a46a;font-size:14px;letter-spacing:.2em}
+  .review p{font-size:14px;color:#555;line-height:2}
+  .lead-box{max-width:820px;margin:0 auto}
+  .lead-box p{font-size:15px;line-height:2.2;color:#444;margin-bottom:1.4em}
+  .centered{text-align:center}
+
+  .offer{max-width:960px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:28px}
+  .offer-card{border:1px solid var(--line);padding:36px 32px;background:#fff}
+  .offer-card h3{font-family:var(--serif);font-weight:400;font-size:18px;letter-spacing:.14em;margin-bottom:12px}
+  .offer-card p{font-size:14px;line-height:2;color:#444}
+  .price{font-family:var(--serif);font-size:20px;color:var(--accent);margin-top:10px;letter-spacing:.1em}
+
+  /* Info & map */
+  .info{max-width:1000px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .info table{width:100%;border-collapse:collapse;font-size:14px}
+  .info th,.info td{padding:18px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top;line-height:1.9}
+  .info th{width:30%;font-family:var(--serif);font-weight:400;color:var(--mute);letter-spacing:.14em}
+  .info a{color:var(--accent)}
+  .map-wrap iframe{width:100%;height:340px;border:0;display:block;filter:grayscale(.15) saturate(.85)}
+  .map-btn-wrap{margin-top:18px;text-align:right}
+  .map-btn-wrap .btn{padding:14px 40px;font-size:14px}
+
+  footer{padding:64px 8% 56px;text-align:center;font-family:var(--serif);font-size:13px;letter-spacing:.3em;color:var(--mute);border-top:1px solid var(--line)}
+
+  @media (max-width:860px){
+    .fv-inner{grid-template-columns:1fr}
+    .brand-vertical{top:28px;left:18px;font-size:11px}
+    .catch{grid-column:1;padding:110px 0 20px 0;justify-content:center}
+    .catch h1{font-size:clamp(22px,6.4vw,32px);letter-spacing:.2em}
+    .fv-side{position:relative;left:auto;bottom:auto;width:auto;max-width:none;align-items:center;text-align:center;padding:0 24px 48px}
+    .fv-intro{font-size:14px;line-height:2.1;letter-spacing:.1em;margin-bottom:28px}
+    .sec{padding:96px 24px}
+    .split,.info,.reviews,.offer{grid-template-columns:1fr;gap:48px}
+    .split.rev .split-img{order:0}
+    .info th{width:34%}
+    .map-btn-wrap{text-align:center}
+  }
+  @media (max-width:520px){
+    .fv{background-position:65% center}
+    .btn{padding:16px 40px}
+  }
+</style>
+</head>
+<body>
+
+<!-- FV -->
+<section class="fv">
+  <div class="fv-inner">
+    <p class="brand-vertical">クリーニングヴィクトリー 秋田市</p>
+    <div class="catch">
+      <h1>プロの技術で、<br>大切な一着を。</h1>
+    </div>
+    <div class="fv-side">
+      <p class="fv-intro">一般衣類から特殊品まで、<br>クリーニング師が丁寧に仕上げます。<br>新規入会の方はクリーニング代が半額になります。</p>
+      <a class="btn" href="#info">店舗情報を見る</a>
+    </div>
+  </div>
+</section>
+
+<!-- 強み・歩み（左画像） -->
+<section class="sec">
+  <div class="split">
+    <div class="split-img"><img src="images/01.jpg" alt="クリーニングヴィクトリーの店舗"></div>
+    <div class="split-text">
+      <p class="sec-head">ABOUT</p>
+      <h2 class="sec-title">地元秋田で、<br>丁寧な仕上がりを。</h2>
+      <p>クリーニングヴィクトリーは、秋田市楢山佐竹町で営業する、クリーニング専門店です。Yシャツから着物まで、どんな衣類でもお気軽にご相談いただけます。</p>
+      <p>クリーニング師の専門技術を活かし、一般衣類から特殊品まで、丁寧かつ迅速な仕上がりを心がけています。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 取扱品目・技術（右画像） -->
+<section class="sec bg-soft">
+  <div class="split rev">
+    <div class="split-img"><img src="images/02.jpg" alt="丁寧な仕上げ"></div>
+    <div class="split-text">
+      <p class="sec-head">SERVICE</p>
+      <h2 class="sec-title">衣類ごとに、<br>最適なお手入れを。</h2>
+      <p>素材や汚れに合わせて、お手入れの方法を選んでいます。幅広い品物に対応できるのも、専門店ならではの強みです。</p>
+      <ul class="points">
+        <li><strong>ドライ・ウェットクリーニング</strong>衣類の素材に合わせて、洗い方を使い分けます。</li>
+        <li><strong>しみ抜き・復元加工</strong>気になる汚れや、型崩れのお直しにも対応します。</li>
+        <li><strong>和服・革製品・靴</strong>着物や革靴、革製品のお手入れもお任せください。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- イチオシ（左画像） -->
+<section class="sec">
+  <div class="split">
+    <div class="split-img"><img src="images/03.jpg" alt="スーツケース修理"></div>
+    <div class="split-text">
+      <p class="sec-head">PICK UP</p>
+      <h2 class="sec-title">クリーニングと、<br>修理のご相談も。</h2>
+      <p>ハンドルやキャスターの破損など、買い換える前にぜひご相談ください。お見積りは無料です。部品を取り寄せ、最適な方法で修理いたします。</p>
+      <p>修理料金はブランドや部品の状況により異なります。ハンドル交換は7,500円〜、キャスター交換は4,500円〜が目安です。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 特典・お客様の声 -->
+<section class="sec bg-soft">
+  <div class="lead-box centered">
+    <p class="sec-head">MEMBER</p>
+    <h2 class="sec-title">新規入会の特典</h2>
+    <p>新規入会時、その場でクリーニング代が半額になります。入会金は無料で、カード発行代は100円です。</p>
+  </div>
+  <div class="reviews" style="margin-top:56px">
+    <div class="review">
+      <div class="stars">★★★★★</div>
+      <p>安くて丁寧な仕上がりです。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 有ればいいなと思うサービス（画像なし） -->
+<section class="sec">
+  <div class="lead-box centered">
+    <p class="sec-head">IDEA</p>
+    <h2 class="sec-title">有ればいいなと思うサービス</h2>
+    <p>冬物のコートやダウンジャケットなど、かさばる衣類を次のシーズンまで保管するサービスです。自宅の収納場所に困っている方の負担を減らし、衣類を適切な環境で保管できる仕組みを整えることで、お客様の利便性向上や継続的なご利用にもつながると考えます。</p>
+  </div>
+</section>
+
+<!-- 店舗情報 + マップ -->
+<section class="sec bg-soft" id="info">
+  <div class="info">
+    <div>
+      <p class="sec-head">ACCESS</p>
+      <h2 class="sec-title">店舗情報</h2>
+      <table>
+        <tr><th>店舗名</th><td>クリーニングヴィクトリー</td></tr>
+        <tr><th>住所</th><td>〒 秋田県秋田市楢山佐竹町1-1<br>ディスカウントストア・ドジャーズ楢山店向かい</td></tr>
+        <tr><th>電話番号</th><td><a href="tel:0120814570">0120-814-570（フリーダイヤル）</a><br><a href="tel:0188343340">018-834-3340</a></td></tr>
+        <tr><th>営業時間</th><td>平日 7:30〜19:30<br>日曜・祝日 12:00〜18:00</td></tr>
+        <tr><th>定休日</th><td>第1・第3日曜日、毎週水曜日</td></tr>
+        <tr><th>メール</th><td><a href="mailto:victry@cocoa.plala.or.jp">victry@cocoa.plala.or.jp</a></td></tr>
+        <tr><th>公式サイト</th><td><a href="https://www.cleaningvictory.com" target="_blank" rel="noopener">https://www.cleaningvictory.com</a></td></tr>
+        <tr><th>会社名</th><td>合名会社しろやドライ・ヴィクトリー</td></tr>
+      </table>
+    </div>
+    <div class="map-wrap">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3069.439825126!2d140.11978557548036!3d39.70729729851288!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5f8fc2fa00e807cf%3A0x34b7115508d4f885!2z44Kv44Oq44O844OL44Oz44Kw44O044Kj44Kv44OI44Oq44O8IOWQiOWQjeS8muekvuOBl-OCjeOChOODieODqeOCpA!5e0!3m2!1sja!2sjp!4v1797571891398!5m2!1sja!2sjp" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" title="クリーニングヴィクトリーの地図"></iframe>
+      <div class="map-btn-wrap">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=%E7%A7%8B%E7%94%B0%E7%9C%8C%E7%A7%8B%E7%94%B0%E5%B8%82%E6%A5%A2%E5%B1%B1%E4%BD%90%E7%AB%B9%E7%94%BA1-1" target="_blank" rel="noopener">地図を開く</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>クリーニングヴィクトリー</footer>
+
+</body>
+</html>
